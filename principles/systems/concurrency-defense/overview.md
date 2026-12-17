@@ -33,4 +33,5 @@ status: draft
 
 ## İlişkiler
 
+- **dayanır:** [İyileştirmeden önce anla](../../understand-before-improving.md) — Bölümün sonucuna göre eşzamanlılık sorunlarının olası kaynakları bilinmeli, kütüphane öğrenilmeli ve temel algoritmalar tanınmalıdır (Sonuç, [sayfa 190–191](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-190.js)).
 - **dayanır:** [Sınıfın değişmek için tek bir nedeni olmalıdır](../../classes/small-classes/single-responsibility.md) — Kitap savunma ilkelerinin ilki olarak tek sorumluluk ilkesini verir: eşzamanlılık tasarımı kendi başına bir değişme nedenidir [sayfa 181](https://github.com/saadettinBerber/clean-code-tr/blob/fd1dc35568f5b562aac6136a7627b5a9164c6b64/data/pages/page-181.js).
